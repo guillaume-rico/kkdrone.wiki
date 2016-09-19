@@ -31,32 +31,32 @@ L'équation temporelle correspondante est la suivante:
 
 Ci-dessous, le schéma d'un PID parallèle. (Il existe d'autres types de PID, http://www-hadoc.lag.ensieg.inpg.fr/hadoc/discret/liens/pidstr.htm)
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_PID_schema.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_PID_schema.png)
 
 L'équation correspondant au contrôleur PID parallèle est la suivante:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time.png)
 
 Si on dérive les deux cotés, on obtient:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_derive.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_derive.png)
 
 En remplaçant la dérivée par une approximation basée sur la différence (T correspond au temps entre deux calculs):
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z.png)
 
 En simplifiant on obtient l'équation suivante:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z_A.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z_A.png)
 
 La plupart des contrôleur industriels utilisent l'équation suivante (Type B). 
 Dans celle-ci, la partie commande a été enlevée du terme D:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z_B.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z_B.png)
 
 Certains vont plus loin en proposant d'enlever la partie commande du terme P (Type C):
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z_C.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pid_time_z_C.png)
 
 # Filtrage #
 
