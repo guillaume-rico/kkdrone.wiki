@@ -4,10 +4,10 @@ La batterie qui alimente le drone doit être une 3S, capable de sortir 60A.
 # Nombre d'élément #
 Le nombre d'élément sen série (S) d'une batterie définit la tension nominal de la batterie. Chaque élément d'une batterie LiPo à une tension nominal de 3,7V.
 
-Il existe une notation pour les éléments en parallele : P. Par habitude, on n'indique pas le nombre d'élément en parallele quand il n'y en a qu'un.
-
+Il existe une notation pour les éléments en parallèle : P. Par habitude, on n'indique pas le nombre d'élément en parallèle quand il n'y en a qu'un.
 
 Le tableau suivant récapitule la tension nominal en fonction du nombre d'élément en série:
+
 | *Nombre d'élément* | *Tension nominale* |
 | --- | --- |
 | 1S | 3.7V |
