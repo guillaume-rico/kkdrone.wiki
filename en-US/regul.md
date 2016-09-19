@@ -1,8 +1,3 @@
-#summary régulation
-
-
-
-
 # Régulation #
 
 ## Introduction ##
@@ -11,25 +6,26 @@
 
 Différente notation trouvée sur le web:
 | *Qui* | *Entrée* | *Erreur* | *Commande* | *Mesure* |
+| --- | --- | --- | --- | --- |
 | Nous, Wikipedia Fr | E | Epsilon | U | S |
 | Wikipedia En | SP (Set Point) | e | u ou MV | PV (Process Value) |
 | Bestune | SP | e | CO | PV |
 
 ## Régulation P ##
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_P_schema.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_P_schema.png)
 
 L'équation temporelle correspondante est la suivante:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_p_time.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_p_time.png)
 
 ## Régulation PI ##
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_PI_schema.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_PI_schema.png)
 
 L'équation temporelle correspondante est la suivante:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pi_time.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_formula_pi_time.png )
 
 ## Régulation PID ##
 
