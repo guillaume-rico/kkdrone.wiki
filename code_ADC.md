@@ -9,8 +9,7 @@ Cette page présente les différentes fonctions présente dans les fichiers du d
 
 
 # Init_ADC #
-{{{
-
+```C++
 /*
  * \fn void Init_ADC(void)
  * \brief Init ADC
@@ -20,7 +19,7 @@ void Init_ADC(void)
   DIDR0   # 0b00111111;    // Digital Input Disable Register - ADC5..0 Digital Input Disable
   ADCSRB   # 0b00000000;   // ADC Control and Status Register B - ADTS2:0
 }
-}}}
+```
 
 # read_adc #
 {{{
