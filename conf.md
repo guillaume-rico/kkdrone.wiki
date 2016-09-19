@@ -24,18 +24,18 @@ En sachant que le 0 % est a fond en tournant le potentiomètre dans le sens anti
 
 # Min Max Moteur #
 
-  # Mettre le potentiomètre "Yaw" à 0 (a fond sens antihoraire)
-  # Mettre le stick des gaz dans la position la plus haute (A fond)
-  # Allumer la télécommande
-  # Brancher la batterie du coptere
-  # Musique de lancement des moteurs (1-2-3)
-  # Attendre un bip court (cette séquence peut changer en fonction des ESCs)
-  # Suivi (1 seconde après) de 2 bip court (cette séquence peut changer en fonction des ESCs)
-  # Mettre les gaz à zéro
-  # 3 bips court puis 1 bip long (cette séquence peut changer en fonction des ESCs)
-  # Le min et max des gaz est enregistré dans les ESCs. En manipulant la commande des gaz vous pouvez changer la vitesse de rotation des moteurs.
-  # Débrancher la batterie du quadcoptere.
-  # Remettre le gain du Yaw
+  * Mettre le potentiomètre "Yaw" à 0 (a fond sens antihoraire)
+  * Mettre le stick des gaz dans la position la plus haute (A fond)
+  * Allumer la télécommande
+  * Brancher la batterie du coptere
+  * Musique de lancement des moteurs (1-2-3)
+  * Attendre un bip court (cette séquence peut changer en fonction des ESCs)
+  * Suivi (1 seconde après) de 2 bip court (cette séquence peut changer en fonction des ESCs)
+  * Mettre les gaz à zéro
+  * 3 bips court puis 1 bip long (cette séquence peut changer en fonction des ESCs)
+  * Le min et max des gaz est enregistré dans les ESCs. En manipulant la commande des gaz vous pouvez changer la vitesse de rotation des moteurs.
+  * Débrancher la batterie du quadcoptere.
+  * Remettre le gain du Yaw
 
 # Inversion Gyroscope #
 
