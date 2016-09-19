@@ -66,6 +66,7 @@ La numérotation des moteurs est:
 Avec deux jeux de câbles, il faut connecter le récepteur à la carte. L'alimentation du récepteur est faite par la carte.
 
 | Receiver plug | Board plug | Cable |
+| --- | --- | --- |
 | CH1 | AIL | Cable 1 : black wire |
 | CH2 | ELE | Cable 1 : red wire |
 | CH3 | THR | Cable 1 : white wire |
