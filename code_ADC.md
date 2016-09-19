@@ -22,7 +22,7 @@ void Init_ADC(void)
 ```
 
 # read_adc #
-{{{
+```C++
 /*
  * \fn void read_adc(uint8_t channel)
  * \brief This function read ADC channel
@@ -37,10 +37,10 @@ void read_adc(uint8_t channel)
   while (ADCSRA & (1 << ADSC));  // wait to complete
 
 }
-}}}
+```
 
 # ReadGainPots #
-{{{
+```C++
 /*
  * \fn void ReadGainPots(void)
  * \brief This function populates following vars:
@@ -64,10 +64,10 @@ void ReadGainPots(void)
   GainInADC[YAW] +# ((uint16_t) ADCH <<8);
 	GainInADC[YAW] # 1024 - GainInADC[YAW]; 
 }
-}}}
+```
 
 # ReadGyros #
-{{{
+```C++
 /*
  * \fn void ReadGyros(bool calibrate)
  * \brief This function read gyros
@@ -92,4 +92,4 @@ void ReadGyros(bool calibrate)
   if (!calibrate)  gyroADC[YAW]   -# gyroZero[YAW];
 
 }
-}}}
+```

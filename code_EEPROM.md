@@ -11,7 +11,7 @@ L'EEPROM est une mémoire présente dans le microcontrolleur. Cette mémoire con
 
 # Set_EEPROM_Default_Config #
 
-{{{
+```C++
 /*
  * \fn void void Set_EEPROM_Default_Config(void)
  * \brief Init config
@@ -27,10 +27,10 @@ void Set_EEPROM_Default_Config(void)
 	Config.RxChannel3ZeroOffset  # 1120;
 	Config.RxChannel4ZeroOffset  # 1520;
 }
-}}}
+```
 
 # Save_Config_to_EEPROM #
-{{{
+```C++
 /*
  * \fn void Save_Config_to_EEPROM(void)
  * \brief Save config in EEPROM
@@ -42,10 +42,10 @@ void Save_Config_to_EEPROM(void)
 	eeprom_write_block_changes( (const void*) &Config, (void*) EEPROM_DATA_START_POS, sizeof(CONFIG_STRUCT));  //current_config CONFIG_STRUCT
 	sei();
 }
-}}}
+```
 
 # Initial_EEPROM_Config_Load #
-{{{
+```C++
 /*
  * \fn void Initial_EEPROM_Config_Load(void)
  * \brief Load config
@@ -64,10 +64,10 @@ void Initial_EEPROM_Config_Load(void)
 		eeprom_read_block(&Config, (void*) EEPROM_DATA_START_POS, sizeof(CONFIG_STRUCT));
 	}
 }
-}}}
+```
 
 # eeprom_write_block_changes #
-{{{
+```C++
 /*
  * \fn void eeprom_write_block_changes( const uint8_t * src, void * dest, size_t size )
  * \brief Write a block in memory
@@ -87,10 +87,10 @@ void eeprom_write_block_changes( const uint8_t * src, void * dest, size_t size )
 		dest++;
 	}
 }
-}}}
+```
 
 # eeprom_write_byte_changed #
-{{{
+```C++
 /*
  * \fn void eeprom_write_byte_changed( uint8_t * addr, uint8_t value )
  * \brief
@@ -104,4 +104,4 @@ void eeprom_write_byte_changed( uint8_t * addr, uint8_t value )
 		eeprom_write_byte( addr, value );
 	}
 }
-}}}
+```

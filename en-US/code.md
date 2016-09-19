@@ -95,7 +95,7 @@ Elle permet aussi le changement de la config :
 
 ### Activation des pins en entrées/sortie ###
 
-{{{
+```C++
   MCUCR |# (1<<PUD);  // Pull-up Disable
 
   RX_ROLL_DIR     # INPUT;
@@ -119,11 +119,11 @@ Elle permet aussi le changement de la config :
   M6_DIR              # OUTPUT;
 #endif
   LED_DIR            # OUTPUT;
-}}}
+```
 
 ### Interruptions ###
 
-{{{
+```C++
   // pin change interrupt enables
   PCICR |# (1 << PCIE0);      // PCINT0..7    
   PCICR |# (1 << PCIE2);      // PCINT16..23
@@ -135,11 +135,11 @@ Elle permet aussi le changement de la config :
   EICRA  # (1 << ISC00) | (1 << ISC10);  // Any change INT0, INT1
   EIMSK  # (1 << INT0) | (1 << INT1);    // External Interrupt Mask Register
   EIFR |# (1 << INTF0) | (1 << INTF1);
-}}}
+```
 
 ### Timers ###
 
-{{{
+```C++
   // timer0 (8bit) - run @ 8MHz
   // used to control ESC/servo pulse length
   TCCR0A # 0;            // normal operation
@@ -158,19 +158,19 @@ Elle permet aussi le changement de la config :
   TIMSK2 # 0;
   TIFR2  # 0;
   TCNT2 # 0;    // reset counter
-}}}
+```
 
 ### Intialiasation EEPROM et ADC ###
 
-{{{
+```C++
   Initial_EEPROM_Config_Load();  // loads config at start-up 
 
   Init_ADC();
-}}}
+```
 
 ### Intialisation des variables ###
 
-{{{
+```C++
   GyroCalibrated # false;
 
   Armed # false;
@@ -181,7 +181,7 @@ Elle permet aussi le changement de la config :
   RxChannel2 # Config.RxChannel2ZeroOffset;    // 1520;
   RxChannel3 # Config.RxChannel3ZeroOffset;    // 1120;
   RxChannel4 # Config.RxChannel4ZeroOffset;    // 1520;
-}}}
+```
 
 ### Gestion de la configuration ###
 Si les trois potentiometre sont à 0, la config enregistrée en EEPROM est éffacée.
@@ -193,7 +193,7 @@ si le potar de ROLL est à 0, l'utilisateur peut inverser les Gyros.
 
 Si le potar YAW est à 0, l'utilisateur peut reconfigurer le min/max des ESCs.
 
-{{{
+```C++
   
   ReadGainPots();
   ReadGainPots();
@@ -223,7 +223,7 @@ Si le potar YAW est à 0, l'utilisateur peut reconfigurer le min/max des ESCs.
   {
     configuration_throttle();
   }
-}}}
+```
 
 ## loop ##
 Cette fonction s'occupe du fonctionnement du microcontroleur.
@@ -238,15 +238,15 @@ Cette fonction s'occupe du fonctionnement du microcontroleur.
  # Pilotage des moteurs
 
 ### 1. Lecture des infos de la radio ###
-{{{
+```C++
   RxGetChannels();
-}}}
+```
 
 ### 2. Gestion armement / desarmement ###
 Si les gaz sont à 0 et que le yaw est à gauche : désarmement
 Si les gaz sont à 0 et que le yaw est à droite : armement
 
-{{{
+```C++
   if ( RxInCollective < STICKARM_MIN_COLLECTIVE) {
     // check for stick arming (Timer2 @ 8MHz/1024 # 7812.5KHz)
     // arm: yaw right (>60), dis-arm: yaw left (<-60)
@@ -283,14 +283,14 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
       return;
     }
   }
-}}}
+```
 ### 3. Lecture des Gyros ###
-{{{
+```C++
   //--- Read gyros ---
   ReadGyros(false);
-}}}
+```
 ### 4. Asservissement de la puissance collective ###
-{{{
+```C++
   //--- Start mixing by setting collective to motor input 1,2,3 and 4 ---
   if (RxInCollective > MAX_COLLECTIVE) RxInCollective # MAX_COLLECTIVE;
   MotorOut1 # RxInCollective;
@@ -303,9 +303,9 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
   MotorOut5 # RxInCollective;
   MotorOut6 # RxInCollective;
 #endif
-}}}
+```
 ### 5. Asservissement du Roll ###
-{{{
+```C++
   //--- Calculate roll gyro output ---
   MotorOut # PID_compute(ROLL,Config.RollGyroDirection);
 
@@ -339,9 +339,9 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
 #error No Copter configuration defined !!!!
 #endif
 
-}}}
+```
 ### 6. Asservissement du Pitch ###
-{{{
+```C++
   //--- Calculate pitch gyro output ---
   MotorOut # PID_compute(PITCH,Config.PitchGyroDirection);
 
@@ -380,9 +380,9 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
 #error No Copter configuration defined !!!!
 #endif
 
-}}}
+```
 ### 7. Asservissement du Yaw ###
-{{{
+```C++
   //--- Calculate yaw gyro output ---
 #ifdef TRI_COPTER
 
@@ -441,9 +441,9 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
 #endif
 
 #endif
-}}}
+```
 ### 8. Pilotage des moteurs ###
-{{{
+```C++
   //--- Limit the lowest value to avoid stopping of motor if motor value is under-saturated ---
   if ( MotorOut1 < 10 )  MotorOut1 # 10;    // this is the motor idle level
   if ( MotorOut2 < 10 )  MotorOut2 # 10;  
@@ -474,4 +474,4 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
   }
 
   if (Armed) output_motor_ppm();    // output ESC signal
-}}}
+```

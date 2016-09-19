@@ -9,7 +9,7 @@ Cette page présente les différentes fonctions présente dans les fichiers du d
 
 
 # PID_init #
-{{{
+```C++
 
 /*
 * \fn void PID_init(void)
@@ -32,10 +32,10 @@ void PID_init(void)
 
 }
 
-}}}
+```
 
 # PID_compute #
-{{{
+```C++
 
 /*
 * \fn int16_t PID_compute(uint8_t axis, uint8_t gyroDirection)
@@ -161,4 +161,4 @@ int16_t PID_compute (uint8_t axis, uint8_t gyroDirection)
 	return U;
 }
 
-}}}
+```

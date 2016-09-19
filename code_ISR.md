@@ -11,7 +11,7 @@ ISR : Interrupt Service Routine.
 
 
 # ISR(PCINT2_vect) #
-{{{
+```C++
  // RX_ROLL
  ISR(PCINT2_vect)
  {
@@ -25,10 +25,10 @@ ISR : Interrupt Service Routine.
 		RxChannelsUpdatingFlag # 0;
 	}
 }
-}}}
+```
 
 # ISR(INT0_vect) #
-{{{
+```C++
 // RX_PITCH
 ISR(INT0_vect)
 {
@@ -42,10 +42,10 @@ ISR(INT0_vect)
     RxChannelsUpdatingFlag # 0;
   }
 }
-}}}
+```
 
 # ISR(INT1_vect) #
-{{{
+```C++
 // RX_COLL
 ISR(INT1_vect)
 {
@@ -59,10 +59,10 @@ ISR(INT1_vect)
     RxChannelsUpdatingFlag # 0;
   }
 }
-}}}
+```
 
 # ISR(PCINT0_vect) #
-{{{
+```C++
 // RX_YAW
 ISR(PCINT0_vect)
 {
@@ -77,4 +77,4 @@ ISR(PCINT0_vect)
     RxChannelsUpdatingFlag # 0;
   }
 }
-}}}
+```

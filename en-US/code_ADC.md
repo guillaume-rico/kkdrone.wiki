@@ -9,7 +9,7 @@ Cette page présente les différentes fonctions présente dans les fichiers du d
 
 
 # Init_ADC #
-{{{
+```C++
 
 /*
  * \fn void Init_ADC(void)
@@ -20,10 +20,10 @@ void Init_ADC(void)
   DIDR0   # 0b00111111;    // Digital Input Disable Register - ADC5..0 Digital Input Disable
   ADCSRB   # 0b00000000;   // ADC Control and Status Register B - ADTS2:0
 }
-}}}
+```
 
 # read_adc #
-{{{
+```C++
 /*
  * \fn void read_adc(uint8_t channel)
  * \brief This function read ADC channel
@@ -38,10 +38,10 @@ void read_adc(uint8_t channel)
   while (ADCSRA & (1 << ADSC));  // wait to complete
 
 }
-}}}
+```
 
 # ReadGainPots #
-{{{
+```C++
 /*
  * \fn void ReadGainPots(void)
  * \brief This function populates following vars:
@@ -65,10 +65,10 @@ void ReadGainPots(void)
   GainInADC[YAW] +# ((uint16_t) ADCH <<8);
 	GainInADC[YAW] # 1024 - GainInADC[YAW]; 
 }
-}}}
+```
 
 # ReadGyros #
-{{{
+```C++
 /*
  * \fn void ReadGyros(bool calibrate)
  * \brief This function read gyros
@@ -93,4 +93,4 @@ void ReadGyros(bool calibrate)
   if (!calibrate)  gyroADC[YAW]   -# gyroZero[YAW];
 
 }
-}}}
+```
