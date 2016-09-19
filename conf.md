@@ -39,35 +39,35 @@ En sachant que le 0 % est a fond en tournant le potentiomètre dans le sens anti
 
 # Inversion Gyroscope #
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/axe.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/axe.png)
 
 Il est souvent indispensable après une nouvelle installation de devoir inverser la réponse d'un des trois accéléromètre.
 
 Pour savoir si un axe de correction est mauvais:
-  # Enlever les hélices!!!
-  # Brancher la batterie puis armer votre carte
-  # Augmenter très légèrement les gaz pour obtenir un faible vitesse de rotation
-  # Prendre le drone en main et amener deux bras motorisé de part et d'autre de votre tête
-  # Vérification du gyroscope du Pitch (tangage):
-    # Pencher le quad vers l'avant
-    # Les deux moteurs de devant doivent accélérer et les deux moteurs de derrière doivent ralentir
-    # Si ce n'est pas le cas, le gyroscope est à l'envers
-  # Vérification du gyroscope du Roll (roulis):
-    # Pencher le quad vers la gauche
-    # Les deux moteurs de gauche doivent accélérer et les deux moteurs de droite doivent ralentir
-    # Si ce n'est pas le cas, le gyroscope est à l'envers
-  # Vérification du gyroscope du Yaw (lacet):
-    # Tourner le quad sur lui même
-    # Les deux moteurs qui tourne dans le même sens doivent accélérer et les deux autres ralentir
-    # Si ce n'est pas le cas, le gyroscope est à l'envers
-  # Inversion des gyroscopes. Pour chaque gyroscope à l'envers
-    # Débrancher la batterie
-    # Mettre le potentiomètre du Roll à 0 (a fond sens antihoraire)
-    # Brancher la batterie.
-    # La LED bleue clignote trois fois.
-    # Pousser le stick correspondant à l'axe du gyro que vous souhaiter inverser.
-    # la LED doit clignoter indéfiniment
-    # Débrancher la batterie
-    # Restaurer la valeur du potentiomètre Roll.
+  * Enlever les hélices!!!
+  * Brancher la batterie puis armer votre carte
+  * Augmenter très légèrement les gaz pour obtenir un faible vitesse de rotation
+  * Prendre le drone en main et amener deux bras motorisé de part et d'autre de votre tête
+  * Vérification du gyroscope du Pitch (tangage):
+    * Pencher le quad vers l'avant
+    * Les deux moteurs de devant doivent accélérer et les deux moteurs de derrière doivent ralentir
+    * Si ce n'est pas le cas, le gyroscope est à l'envers
+  * Vérification du gyroscope du Roll (roulis):
+    * Pencher le quad vers la gauche
+    * Les deux moteurs de gauche doivent accélérer et les deux moteurs de droite doivent ralentir
+    * Si ce n'est pas le cas, le gyroscope est à l'envers
+  * Vérification du gyroscope du Yaw (lacet):
+    * Tourner le quad sur lui même
+    * Les deux moteurs qui tourne dans le même sens doivent accélérer et les deux autres ralentir
+    * Si ce n'est pas le cas, le gyroscope est à l'envers
+  * Inversion des gyroscopes. Pour chaque gyroscope à l'envers
+    * Débrancher la batterie
+    * Mettre le potentiomètre du Roll à 0 (a fond sens antihoraire)
+    * Brancher la batterie.
+    * La LED bleue clignote trois fois.
+    * Pousser le stick correspondant à l'axe du gyro que vous souhaiter inverser.
+    * la LED doit clignoter indéfiniment
+    * Débrancher la batterie
+    * Restaurer la valeur du potentiomètre Roll.
 
 Dans notre config actuelle, il n'y aucun gyro a inverser.
