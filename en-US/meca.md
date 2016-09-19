@@ -17,11 +17,11 @@ Après de nombreuses chutes, nous avons changé le montage des moteurs:
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_3.PNG)
 
-# Intallation des ressorts #
+# Installation des ressorts #
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_4.PNG)
 
-Les ressorts cassent ou s'éjecte très rapidement. Le top pour amortir les chutes est de caller de la mousse entre les deux éléments en carbone du pied.
+Les ressorts cassent ou s'éjecte très rapidement. Le top pour amortir les chutes est de caler de la mousse entre les deux éléments en carbone du pied.
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_5.PNG)
 
@@ -36,19 +36,20 @@ Les ressorts cassent ou s'éjecte très rapidement. Le top pour amortir les chut
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_10.PNG)
 
 # Installation de la carte #
-La fleche sur la KKmulticopter indique l'avant. L'avant doit être situé entre les deux pates rouges.
+La flèche sur la KKmulticopter indique l'avant. L'avant doit être situé entre les deux pattes rouges.
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_11.PNG)
 
 # Motor wiring to KKmutlicopter board #
 
 La numérotation des moteurs est:
- = Arriere gauche
+ = Arrière gauche
  = Avant gauche
- = Arriere droite
+ = Arrière droite
  = Avant droite
 
 | Motor's ESC | Motor plug on the board |
+| --- | --- |
 | Motor 1 | M1 |
 | Motor 2 | M2 |
 | Motor 3 | M3 |
@@ -74,4 +75,4 @@ Avec deux jeux de câbles, il faut connecter le récepteur à la carte. L'alimen
 
 # Protections #
 
-La carte électronique est relativement fragile : Elle n'aime pas les atterissage sur le dos! Il faut absolument mettre une protection autour de la carte.
+La carte électronique est relativement fragile : Elle n'aime pas les atterrissage sur le dos! Il faut absolument mettre une protection autour de la carte.
