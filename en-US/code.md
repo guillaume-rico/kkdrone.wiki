@@ -114,7 +114,7 @@ Elle permet aussi le changement de la config :
   M2_DIR              # OUTPUT;
   M3_DIR              # OUTPUT;
   M4_DIR              # OUTPUT;
-#if defined(HEX_COPTER) || defined(Y6_COPTER)
+#if defined(HEX_COPTER) | defined(Y6_COPTER)
   M5_DIR              # OUTPUT;
   M6_DIR              # OUTPUT;
 #endif
@@ -299,7 +299,7 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
 #ifndef TRI_COPTER
   MotorOut4 # RxInCollective;
 #endif
-#if defined(HEX_COPTER) || defined(Y6_COPTER)
+#if defined(HEX_COPTER) | defined(Y6_COPTER)
   MotorOut5 # RxInCollective;
   MotorOut6 # RxInCollective;
 #endif
@@ -451,13 +451,13 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
 #ifndef TRI_COPTER
   if ( MotorOut4 < 10 )  MotorOut4 # 10;  
 #endif
-#if defined(HEX_COPTER) || defined(Y6_COPTER)
+#if defined(HEX_COPTER) | defined(Y6_COPTER)
   if ( MotorOut5 < 10 )  MotorOut5 # 10;  
   if ( MotorOut6 < 10 )  MotorOut6 # 10;  
 #endif  
   //--- Output to motor ESC's ---
 
-  if (RxInCollective < STICKARM_MIN_COLLECTIVE + 1 || !Armed || !GyroCalibrated)  // turn off motors if collective below 1% ???
+  if (RxInCollective < STICKARM_MIN_COLLECTIVE + 1 | !Armed | !GyroCalibrated)  // turn off motors if collective below 1% ???
   {                                                  // or  if gyros not calibrated
     MotorOut1 # 0;
     MotorOut2 # 0;
@@ -467,7 +467,7 @@ Si les gaz sont à 0 et que le yaw est à droite : armement
 #else
     MotorOut4 # 50;
 #endif
-#if defined(HEX_COPTER) || defined(Y6_COPTER)
+#if defined(HEX_COPTER) | defined(Y6_COPTER)
     MotorOut5 # 0;
     MotorOut6 # 0;
 #endif

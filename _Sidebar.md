@@ -1,16 +1,23 @@
-[Introduction](Home)
 
-1. Modifications
-   * Télécommande
-        * [Ajout d'une batterie](mod_batterie)
-        * [Ajout d'une antenne](mod_antenne_tx)
-    * Drone
-        * [Changement emplacement de l'antenne](mod_antenne_rx)
-        * [Changement de la lentille](mod_lens)
-
-2. Drone
-
-  * Télécommande
-  
-    * [Branchement de lunette](branchement_lunettes)
-    * [Calibration Gyroscope](calibration_gyroscope)
+  * [Introduction](Home)
+  * Assemblage
+    * [Achat](buy)
+    * [Assemblage mécanique](meca)
+    * [Chargement du code](load_code)
+    * [Configuration](conf)
+    * [Vol](vol)
+  * Eléments
+    * [Code](code)
+      * [Modélisation](model)
+      * [Régulation](regul)
+      * [ADC](code_ADC)
+      * [EEPROM](code_EEPROM)
+      * [ISR](code_ISR)
+      * [REGUL](code_REGUL)
+    * [KK board](kkboard)
+    * [Batteries](bat)
+    * [Moteur](motor)
+    * [ESC](esc)
+    * [Telecommande HK T6A V2](telecommande_hk_t6a_v2) 
+    * [Mécanique](kkmeca)
+  * [liens](link)

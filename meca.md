@@ -1,8 +1,3 @@
-#summary mecanique
-
-
-<wiki:toc max_depth="1" />
-
 # Introduction #
 
 Petit tutoriel pour le montage mécanique du drone
@@ -53,13 +48,14 @@ La numérotation des moteurs est:
  # Arriere droite
  # Avant droite
 
-|| ESC du moteur || Prise moteur sur la carte ||
-|| Moteur 1 || M1 ||
-|| Moteur 2 || M2 ||
-|| Moteur 3 || M3 ||
-|| Moteur 4 || M4 ||
-|| Non utilisé || M5 ||
-|| Non utilisé || M6 ||
+| ESC du moteur | Prise moteur sur la carte |
+| --- | --- |
+| Moteur 1 | M1 |
+| Moteur 2 | M2 |
+| Moteur 3 | M3 |
+| Moteur 4 | M4 |
+| Non utilisé | M5 |
+| Non utilisé | M6 |
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_motor_num.PNG)
 
@@ -69,11 +65,12 @@ La numérotation des moteurs est:
 
 Avec deux jeux de câbles, il faut connecter le récepteur à la carte. L'alimentation du récepteur est faite par la carte.
 
-|| Prise récepteur || Prise sur la carte || Connecteur servo ||
-|| CH1 || AIL || Connecteur 1 : fil noir ||
-|| CH2 || ELE || Connecteur 1 : fil rouge ||
-|| CH3 || THR || Connecteur 1 : fil blanc ||
-|| CH4 || RUDD || Connecteur 2 ||
+| Prise récepteur | Prise sur la carte | Connecteur servo |
+| --- | --- | --- |
+| CH1 | AIL | Connecteur 1 : fil noir |
+| CH2 | ELE | Connecteur 1 : fil rouge |
+| CH3 | THR | Connecteur 1 : fil blanc |
+| CH4 | RUDD | Connecteur 2 |
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_14.PNG)
 

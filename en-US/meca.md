@@ -53,13 +53,13 @@ La numérotation des moteurs est:
  # Arriere droite
  # Avant droite
 
-|| Motor's ESC || Motor plug on the board ||
-|| Motor 1 || M1 ||
-|| Motor 2 || M2 ||
-|| Motor 3 || M3 ||
-|| Motor 4 || M4 ||
-|| Not used || M5 ||
-|| Not used || M6 ||
+| Motor's ESC | Motor plug on the board |
+| Motor 1 | M1 |
+| Motor 2 | M2 |
+| Motor 3 | M3 |
+| Motor 4 | M4 |
+| Not used | M5 |
+| Not used | M6 |
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_motor_num.PNG)
 
@@ -69,11 +69,11 @@ La numérotation des moteurs est:
 
 Avec deux jeux de câbles, il faut connecter le récepteur à la carte. L'alimentation du récepteur est faite par la carte.
 
-|| Receiver plug || Board plug || Cable ||
-|| CH1 || AIL || Cable 1 : black wire ||
-|| CH2 || ELE || Cable 1 : red wire ||
-|| CH3 || THR || Cable 1 : white wire ||
-|| CH4 || RUDD || Cable 2 ||
+| Receiver plug | Board plug | Cable |
+| CH1 | AIL | Cable 1 : black wire |
+| CH2 | ELE | Cable 1 : red wire |
+| CH3 | THR | Cable 1 : white wire |
+| CH4 | RUDD | Cable 2 |
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_14.PNG)
 

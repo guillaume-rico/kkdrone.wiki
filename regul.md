@@ -1,7 +1,3 @@
-#summary régulation
-
-
-
 
 # Régulation #
 
@@ -10,10 +6,11 @@
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_global_schema.PNG)
 
 Différente notation trouvée sur le web:
-|| *Qui* || *Entrée* || *Erreur* || *Commande* || *Mesure* ||
-|| Nous, Wikipedia Fr || E || Epsilon || U || S ||
-|| Wikipedia En || SP (Set Point) || e || u ou MV || PV (Process Value) ||
-|| Bestune || SP || e || CO || PV ||
+| *Qui* | *Entrée* | *Erreur* | *Commande* | *Mesure* |
+| --- | --- | --- | --- | --- |
+| Nous, Wikipedia Fr | E | Epsilon | U | S |
+| Wikipedia En | SP (Set Point) | e | u ou MV | PV (Process Value) |
+| Bestune | SP | e | CO | PV |
 
 ## Régulation P ##
 

@@ -1,8 +1,3 @@
-#summary Les batteries
-
-
-<wiki:toc max_depth="1" />
-
 # Introduction #
 La batterie qui alimente le drone doit être une 3S, capable de sortir 60A.
 
@@ -13,12 +8,13 @@ Il existe une notation pour les éléments en parallele : P. Par habitude, on n'
 
 
 Le tableau suivant récapitule la tension nominal en fonction du nombre d'élément en série:
-|| *Nombre d'élément* || *Tension nominale* ||
-|| 1S || 3.7V ||
-|| 2S || 7.4V ||
-|| 3S || 11.1V ||
-|| 4S || 14.8V ||
-|| 6S || 22.2V ||
+| *Nombre d'élément* | *Tension nominale* |
+| --- | --- |
+| 1S | 3.7V |
+| 2S | 7.4V |
+| 3S | 11.1V |
+| 4S | 14.8V |
+| 6S | 22.2V |
 
 # Capacité de charge / décharge #
 Exemple 10C : Le chiffre avant le C donne un facteur qui permet de connaitre le courant maximum que peut délivrer la batterie. Ce facteur est à multiplier avec la capacité de la batterie.
