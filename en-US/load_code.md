@@ -31,51 +31,51 @@ exécuter inf-wizard.exe qui se trouve dans le dossier bin
 
 Ne sélectionner aucune des propositions et cliquer suivant
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/2eme_page_wizard.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/2eme_page_wizard.png)
 
 Dans "device name", mettre un nom pour ce nouveau périphérique, par exemple USBasp
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/3eme_page_wizard.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/3eme_page_wizard.png)
 
 Sélectionner un nouveau dossier pour la création des drivers qui vont bien
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/4eme_page_wizard.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/4eme_page_wizard.png)
 
 Cliquer sur Done:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/5eme_page_wizard.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/5eme_page_wizard.png)
 
 
 4.Installation les nouveaux drivers:
 ouvrir votre gestionnaire de périphérique et repérer votre périphérique usb
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/1eme_page_installationusbasp.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/1eme_page_installationusbasp.png)
 
 Demander à mettre a jour le pilote avec "rechercher un pilote sur mon ordinateur"
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/2eme_page_installationusbasp.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/2eme_page_installationusbasp.png)
 
 Puis, choisir parmi une liste de pilotes
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/3eme_page_installationusbasp.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/3eme_page_installationusbasp.png)
 
 Cliquer sur disque fourni (attention sur la capture j'ai déjà USBasp en modèle car déjà installé sur une des entrées usb de mon pc)
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/4eme_page_installationusbasp.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/4eme_page_installationusbasp.png)
 
 Parcourir les dossier pour pointer sur le fichier .inf créé précédemment(dans le fameux dossier créé en 3. qu'on se demandait à quoi il servait !)
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/5eme_page_installationusbasp.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/5eme_page_installationusbasp.png)
 
 Installer les pilotes tout de même malgré les messages
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/6eme_page_installationusbasp.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/6eme_page_installationusbasp.png)
 
 Et....c'est tout bon! 
 
 Connecter l'USBasp avec votre copter.
 
-ATTENTION : Ne pas brancher la batterie par contre le fil rouge doit être branché à l'usbasp. Si les deux sont branché sur la carte (batterie + fil rouge de l'USBasp) ca va la griller!
+ATTENTION : Ne pas brancher la batterie par contre le fil rouge doit être branché à l'usbasp. Si les deux sont branché sur la carte (batterie + fil rouge de l'USBasp) ça va la griller!
 
 # Download #
 
@@ -87,7 +87,7 @@ Sélectionner le firmware désiré (V4.7 KK --> version normale)
 
 Ça doit ressembler à ça:
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/flashtool_conf.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/flashtool_conf.png)
 
 
 Cliquer sur le bouton vert avec un petit homme qui court et ça doit marcher.
@@ -95,6 +95,6 @@ Cliquer sur le bouton vert avec un petit homme qui court et ça doit marcher.
 
 Si vous avez une erreur du style: 
 
-![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/flashtool_error_1.PNG)
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/flashtool_error_1.png)
 
-Débrancher l'USBasp puis le rebrancher tout en ayant flashtool ouvert. Puis rééssayer.
+Débrancher l'USBasp puis le rebrancher tout en ayant flashtool ouvert. Puis réessayer.
