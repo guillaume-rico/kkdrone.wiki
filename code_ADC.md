@@ -1,8 +1,3 @@
-#summary Code présent dans le dossier ADC
-
-
-
-
 # Introduction #
 
 Cette page présente les différentes fonctions présente dans les fichiers du dossier ADC.

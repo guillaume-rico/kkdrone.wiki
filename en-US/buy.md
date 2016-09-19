@@ -1,13 +1,11 @@
-#summary Liste des achats
-
 # Introduction #
 
 Cette page à pour but de recenser les endroits ou acheter les différents éléments du quadcoptere
 
-
-
 # Résumé #
+
 | Objet | Nombre | Prix unitaire | Total |
+| --- | --- | --- | --- |
 | Quadcoptere | 1 | 119$ | 119$ |
 | Helices | 8 | 1.5€ | 12€ |
 | Télécommande | 1 | 45€ | 45€ |
@@ -29,6 +27,7 @@ http://www.intermodel.fr/194-helices-bipale
 Pour ne pas se tromper entre nous nous avons choisit les codes couleurs suivants:
 
 | *Taille de l'hélice* | *Couleurs autorisées* |
+| --- | --- |
 | 9 x 45 | Rouge et noire |
 | 10 x 45 | Bleue et jaune |
 

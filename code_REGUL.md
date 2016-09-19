@@ -1,8 +1,3 @@
-#summary CODE REGUL
-
-
-
-
 # Introduction #
 
 Cette page présente les différentes fonctions présente dans les fichiers du dossier REGUL.

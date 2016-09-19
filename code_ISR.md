@@ -1,8 +1,3 @@
-#summary Code ISR
-
-
-
-
 # Introduction #
 
 Cette page présente les différentes fonctions présente dans les fichiers du dossier ISR.

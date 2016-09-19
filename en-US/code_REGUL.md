@@ -1,8 +1,3 @@
-#summary CODE REGUL
-
-
-
-
 # Introduction #
 
 Cette page présente les différentes fonctions présente dans les fichiers du dossier REGUL.
@@ -19,15 +14,15 @@ void PID_init(void)
 {
 	// Init Kp Ki Kd
 	PID_Kp[YAW]		# GainInADC[YAW] >> 2;
-	PID_Kp[PITCH] # GainInADC[YAW] >> 2;
+	PID_Kp[PITCH] = GainInADC[YAW] >> 2;
 	PID_Kp[ROLL]	# GainInADC[YAW] >> 2;
 
 	PID_Ki[YAW]		# GainInADC[PITCH] >> 2;
-	PID_Ki[PITCH] # GainInADC[PITCH] >> 2;
+	PID_Ki[PITCH] = GainInADC[PITCH] >> 2;
 	PID_Ki[ROLL]	# GainInADC[PITCH] >> 2;
 
 	PID_Kd[YAW]		# GainInADC[ROLL] >> 8;
-	PID_Kd[PITCH] # GainInADC[ROLL] >> 8;
+	PID_Kd[PITCH] = GainInADC[ROLL] >> 8;
 	PID_Kd[ROLL]	# GainInADC[ROLL] >> 8;
 
 }
@@ -51,9 +46,9 @@ int16_t PID_compute (uint8_t axis, uint8_t gyroDirection)
 
 	if (gyroDirection ## GYRO_NORMAL)
 	{
-		S # - gyroADC[axis];
+		S = - gyroADC[axis];
 	} else {
-		S # gyroADC[axis];
+		S = gyroADC[axis];
 	}
 
 	// -512 < S < 512
@@ -61,102 +56,102 @@ int16_t PID_compute (uint8_t axis, uint8_t gyroDirection)
   // -100 < RxInput < 100
 
 	// compute Error
-  error # (RxInput[axis] / 2) - S ;
+  error = (RxInput[axis] / 2) - S ;
 
 	// Compute I term
-	i_term # (PID_Ki[axis] * error) / 256;
+	i_term = (PID_Ki[axis] * error) / 256;
 
   // Anti wind up
 	if (i_term > 50)
-    i_term # 50;
+    i_term = 50;
 
 	if (i_term < -50)
-    i_term # -50;
+    i_term = -50;
 
   #ifdef PID_TYPE_OLDP
   // compute P term
-  p_term # (PID_Kp[axis] * error) / 256;
+  p_term = (PID_Kp[axis] * error) / 256;
 
   // Compute output
-  U # p_term;
+  U = p_term;
   #endif
 
   #ifdef PID_TYPE_P
   // compute P term
-  p_term # (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
+  p_term = (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
 
   // Compute output
-  U #  PID_U_k_1[axis] + p_term;
+  U =  PID_U_k_1[axis] + p_term;
   #endif
 
   #ifdef PID_TYPE_PI
   // compute P term
-  p_term # (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
+  p_term = (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
 
   // Compute output
-  U #  PID_U_k_1[axis] + p_term + i_term;
+  U =  PID_U_k_1[axis] + p_term + i_term;
   #endif
 
   #ifdef PID_TYPE_PI2
   // compute P term
-  p_term # (PID_Kp[axis] * error) / 128;
+  p_term = (PID_Kp[axis] * error) / 128;
 
-	i_term # (PID_Ki[axis] * (error + PID_e_k_1[axis])) / 128;
+	i_term = (PID_Ki[axis] * (error + PID_e_k_1[axis])) / 128;
 
   // Compute output
-  U # p_term + i_term;
+  U = p_term + i_term;
   #endif
 
   #ifdef PID_TYPE_PID2
   // compute P term
-  p_term # (PID_Kp[axis] * error) / 256;
+  p_term = (PID_Kp[axis] * error) / 256;
 
-  i_term # (PID_Ki[axis] * (error + PID_e_k_1[axis])) / 256;
+  i_term = (PID_Ki[axis] * (error + PID_e_k_1[axis])) / 256;
 
-  d_term # (PID_Kd[axis] * (error - PID_e_k_1[axis])) / 256;
+  d_term = (PID_Kd[axis] * (error - PID_e_k_1[axis])) / 256;
 
   // Compute output
-  U # p_term + i_term + d_term;
+  U = p_term + i_term + d_term;
   #endif
 
 	#ifdef PID_TYPE_A
 		// compute P term
-		p_term # (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
+		p_term = (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
 
 		// Compute D term
-		d_term # ((PID_Kd[axis] * PID_SAMPLE_FREQ) * (S - 2 * PID_e_k_1[axis] + PID_e_k_2[axis]) ) / 256;
+		d_term = ((PID_Kd[axis] * PID_SAMPLE_FREQ) * (S - 2 * PID_e_k_1[axis] + PID_e_k_2[axis]) ) / 256;
 
 		// Compute output
-		U # PID_U_k_1[axis] + p_term + i_term + d_term;
+		U = PID_U_k_1[axis] + p_term + i_term + d_term;
 	#endif
 
 	#ifdef PID_TYPE_B
 		// compute P term
-		p_term # (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
+		p_term = (PID_Kp[axis] * (error - PID_e_k_1[axis])) / 256;
 
 		// Compute D term
-		d_term # ((PID_Kd[axis] * PID_SAMPLE_FREQ) * (S - 2 * PID_S_k_1[axis] + PID_S_k_2[axis])) / 256;
+		d_term = ((PID_Kd[axis] * PID_SAMPLE_FREQ) * (S - 2 * PID_S_k_1[axis] + PID_S_k_2[axis])) / 256;
 
 		// Compute output
-		U # PID_U_k_1[axis] + p_term + i_term - d_term;
+		U = PID_U_k_1[axis] + p_term + i_term - d_term;
 	#endif
 
 	#ifdef PID_TYPE_C
 		// compute P term
-		p_term # (PID_Kp[axis] * (S - PID_S_k_1[axis])) / 256;
+		p_term = (PID_Kp[axis] * (S - PID_S_k_1[axis])) / 256;
 
 		// Compute D term
-		d_term # ((PID_Kd[axis] * PID_SAMPLE_FREQ) * (S - 2 * PID_S_k_1[axis] + PID_S_k_2[axis])) / 256;
+		d_term = ((PID_Kd[axis] * PID_SAMPLE_FREQ) * (S - 2 * PID_S_k_1[axis] + PID_S_k_2[axis])) / 256;
 
 		// Compute output
-		U # PID_U_k_1[axis] - p_term + i_term - d_term;
+		U = PID_U_k_1[axis] - p_term + i_term - d_term;
 	#endif
 
 	// Save Values
-  PID_e_k_1[axis] # error;  // error of last sample
-  PID_U_k_1[axis] # U;  // last command
-  PID_S_k_2[axis] # PID_S_k_1[axis];  // last last gyro value
-  PID_S_k_1[axis] # S;  // last gyro value
+  PID_e_k_1[axis] = error;  // error of last sample
+  PID_U_k_1[axis] = U;  // last command
+  PID_S_k_2[axis] = PID_S_k_1[axis];  // last last gyro value
+  PID_S_k_1[axis] = S;  // last gyro value
 
 	return U;
 }

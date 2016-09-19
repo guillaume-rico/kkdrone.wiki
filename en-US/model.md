@@ -1,12 +1,3 @@
-#summary Modélisation du quadcoptere
-
-
-
-
-# Introduction #
-
-Add your content here.
-
 
 # Modélisation du quadcoptere #
 
@@ -47,8 +38,8 @@ Considéré comme un rectangle plein:
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_barre.PNG)
 
 Avec :
- * M # masse des deux profilés
- * L # longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
+ * M = masse des deux profilés
+ * L = longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
 
 #### Moment d’inertie de l’ensemble moteur-hélice ####
 Considéré comme un point:
@@ -56,8 +47,8 @@ Considéré comme un point:
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_moteur.PNG)
 
 Avec :
- * M # masse de 4 moteurs avec fixation, hélices, protection
- * L # longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
+ * M = masse de 4 moteurs avec fixation, hélices, protection
+ * L = longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
 
 #### Moment d’inertie du bloc central ####
 Considéré comme un carré:
@@ -65,8 +56,8 @@ Considéré comme un carré:
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_bloc.PNG)
 
 Avec :
- * M # masse du bloc
- * b # coté du bloc
+ * M = masse du bloc
+ * b = coté du bloc
  
 #### Moment d’inertie Global ####
 

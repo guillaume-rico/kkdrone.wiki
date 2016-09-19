@@ -1,8 +1,3 @@
-#summary configuration
-
-
-
-
 # Introduction #
 
 Le drone est enfin monté, le code chargé. On peut commencer la configuration.

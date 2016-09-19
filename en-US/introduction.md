@@ -1,5 +1,3 @@
-#summary introduction
-
 # Introduction #
 
 This wiki help to mount a Xcopter with kkboard.

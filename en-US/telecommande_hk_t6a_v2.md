@@ -1,8 +1,3 @@
-#summary telecommande hk t6a v2
-
-
-
-
 # Introduction #
 
 # Description #

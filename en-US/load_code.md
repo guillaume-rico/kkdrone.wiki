@@ -1,8 +1,3 @@
-#summary Chargement du code
-
-
-
-
 # Introduction #
 
 Cette page permet de charger le firmware dans la KK board

@@ -1,8 +1,3 @@
-#summary mecanique
-
-
-<wiki:toc max_depth="1" />
-
 # Introduction #
 
 Petit tutoriel pour le montage mécanique du drone
@@ -15,8 +10,8 @@ L'assemblage proposée n'est pas très solide (mais suffit pour les premières h
 
 Une fois que vous avez cassé les supports moteurs en carbone:
 Après de nombreuses chutes, nous avons changé le montage des moteurs:
- # Pour chaque moteur, il est fournit une croix metallique qui se monte sur le dessous du moteur. Monter la croix sur le moteur (Des petites vis noires permettent le montage). 
- # L'objectif de cette deuxième étape est d'assembler la croix sur le profilé en aluminium. Il faut ajouter un trou dans chaque profilé. Puis assembler le bloc croix+moteur sur le profilé.
+ = Pour chaque moteur, il est fournit une croix metallique qui se monte sur le dessous du moteur. Monter la croix sur le moteur (Des petites vis noires permettent le montage). 
+ = L'objectif de cette deuxième étape est d'assembler la croix sur le profilé en aluminium. Il faut ajouter un trou dans chaque profilé. Puis assembler le bloc croix+moteur sur le profilé.
 
 ![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/meca_mount_2.PNG)
 
@@ -48,10 +43,10 @@ La fleche sur la KKmulticopter indique l'avant. L'avant doit être situé entre 
 # Motor wiring to KKmutlicopter board #
 
 La numérotation des moteurs est:
- # Arriere gauche
- # Avant gauche
- # Arriere droite
- # Avant droite
+ = Arriere gauche
+ = Avant gauche
+ = Arriere droite
+ = Avant droite
 
 | Motor's ESC | Motor plug on the board |
 | Motor 1 | M1 |

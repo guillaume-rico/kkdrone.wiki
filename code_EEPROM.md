@@ -1,8 +1,3 @@
-#summary Code EEPROM
-
-
-
-
 # Introduction #
 
 Cette page présente les différentes fonctions présente dans les fichiers du dossier EEPROM.

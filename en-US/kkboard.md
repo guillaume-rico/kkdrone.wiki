@@ -1,5 +1,3 @@
-#summary Analyse de la KK boards
-
 # Introduction #
 
 Petite revue de la KK board
@@ -16,7 +14,7 @@ La datasheet est disponbile à l'adresse suivante:
 http://www.murata.com/products/catalog/pdf/s42e.pdf
 
 La datasheet nous apprend les informations suivantes:
- * Sortie # 1.67 mV pour une vitesse angulaire nulle
+ * Sortie = 1.67 mV pour une vitesse angulaire nulle
  * Vitesse angualire maximum détectable 300°/s
  * Facteur d'échelle : 0.67mV/deg/sec
  * Temps de réponse : 20ms

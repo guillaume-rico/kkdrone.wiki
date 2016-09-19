@@ -1,6 +1,3 @@
-#summary One-sentence summary of this page.
-
-# Introduction #
 
 # Firmware upload #
 You wan download firmware at:

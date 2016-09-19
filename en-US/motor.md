@@ -1,5 +1,3 @@
-#summary One-sentence summary of this page.
-
 # Introduction #
 
 Les moteurs montés sur le drone sont des brushless. Ce sont des moteurs triphasé à aimant permanents.

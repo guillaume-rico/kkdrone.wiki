@@ -1,8 +1,3 @@
-#summary Le banc d'essai
-
-
-<wiki:toc max_depth="1" />
-
 # Introduction #
 
 Pour tester les différents réglages des potars et du Firmware du drone, un banc d'essai peut se révéler très pratique (et ça peut éviter de bonnes gamelles). 

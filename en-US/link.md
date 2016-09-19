@@ -1,8 +1,3 @@
-#summary Différents liens
-
-
-
-
 # kk board #
 http://www.kkmulticopter.com
 
