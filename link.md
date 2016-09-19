@@ -1,24 +1,24 @@
 #summary Différents liens
 
-= Sommaire =
-<wiki:toc max_depth="2" />
 
-= kk board =
+
+
+# kk board #
 http://www.kkmulticopter.com
 
-= ESCs =
+# ESCs #
 ESC du kit : http://www.hobbywing.com/uploadfiles/sx/file/manual/HW-01-SW.pdf
 
-= USBASP =
+# USBASP #
 http://elecrom.wordpress.com/2009/04/19/usbasp-tutorial-usbasp-driver-installation/#comment-2149
 
 http://www.hobbyking.com/hobbyking/store/uploads/527317412X491040X36.pdf
 
 http://www.fischl.de/usbasp/
 
-= Détaillants =
-== Français ==
+# Détaillants #
+## Français ##
 Hélices : http://www.intermodel.fr/
 
-== Reste du monde ==
+## Reste du monde ##
 X copter : http://www.goodluckbuy.com/

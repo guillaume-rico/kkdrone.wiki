@@ -2,7 +2,7 @@
 
 Ce Wiki permet d'assembler les différents éléments d'un drone à base d'une kk board
 
-# Sommaire #
+
 
   * [introduction Introduction]
   * Assemblage

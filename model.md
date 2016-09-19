@@ -1,14 +1,4 @@
-#summary Modélisation du quadcoptere
-
-= Sommaire =
-<wiki:toc max_depth="3" />
-
-= Introduction =
-
-Add your content here.
-
-
-= Modélisation du quadcoptere =
+# Modélisation du quadcoptere #
 
 Le quadcoptere peut être découpé 4 éléments pseudo-indépendants:
  * Gaz général : controle de la hauteur
@@ -19,7 +9,7 @@ Le quadcoptere peut être découpé 4 éléments pseudo-indépendants:
 Trois capteurs sont présents sur la carte. Se sont des capteur d'accélération angulaire:
 Ils mesurent la différence de vitesse angulaire sur les trois axes.   
 
-== Modélisation Roll & Pitch ==
+## Modélisation Roll & Pitch ##
 L'objectif est d'obtenir l’accélération angulaire en fonction de la force exercée par les moteurs.
 Pour trouver le lien, on utilise le principe fondadmental de la dynamique.
 
@@ -32,112 +22,112 @@ A ajouter
   Position angulaire
   Accélération angulaire
 
-=== Principe fondamental de la dynamique (en rotation) ===
+### Principe fondamental de la dynamique (en rotation) ###
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_pfd.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_pfd.PNG)
 
 
 Soit un corps de moment d'inertie constant JΔ par rapport à l'axe de rotation (Δ), l'accélération angulaire subie par ce corps dans un référentiel galiléen est proportionnelle à la somme des moments des forces qu'il subit exprimés au point A, en projection sur (Δ), et inversement proportionnelle à son moment d'inertie.
 
 
-=== Calcul des moments d'inertie ===
-==== Calcul du moment d’inertie des profilés ====
+### Calcul des moments d'inertie ###
+#### Calcul du moment d’inertie des profilés ####
 Considéré comme un rectangle plein:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_inertie_barre.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_barre.PNG)
 
 Avec :
- * M = masse des deux profilés
- * L = longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
+ * M # masse des deux profilés
+ * L # longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
 
-==== Moment d’inertie de l’ensemble moteur-hélice ====
+#### Moment d’inertie de l’ensemble moteur-hélice ####
 Considéré comme un point:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_inertie_moteur.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_moteur.PNG)
 
 Avec :
- * M = masse de 4 moteurs avec fixation, hélices, protection
- * L = longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
+ * M # masse de 4 moteurs avec fixation, hélices, protection
+ * L # longueur du profilé vu de coté (Racine(2) X Longueur du profilé)
 
-==== Moment d’inertie du bloc central ====
+#### Moment d’inertie du bloc central ####
 Considéré comme un carré:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_inertie_bloc.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_bloc.PNG)
 
 Avec :
- * M = masse du bloc
- * b = coté du bloc
+ * M # masse du bloc
+ * b # coté du bloc
  
-==== Moment d’inertie Global ====
+#### Moment d’inertie Global ####
 
 En conclusion le moment d'inertie global est :
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_inertie_global.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_global.PNG)
 
 
-=== Calcul des moment ===
+### Calcul des moment ###
 
 Le schéma ci-dessous résume les forces présentes pour le calcul des moments.
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_schema.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_schema.PNG)
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_force_pg.PNG Force exercée par le poids des 2 ensembles moteur-helice gauches
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_force_pg.PNG) Force exercée par le poids des 2 ensembles moteur-helice gauches
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_force_pd.PNG Force exercée par le poids des 2 ensemble moteur-helice droits
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_force_pd.PNG) Force exercée par le poids des 2 ensemble moteur-helice droits
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_force_hg.PNG Force exercée par les hélices situées à gauches
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_force_hg.PNG) Force exercée par les hélices situées à gauches
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_force_hd.PNG Force exercée par les hélices situées à droites
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_force_hd.PNG) Force exercée par les hélices situées à droites
 
 
-==== Moment Hélice ====
+#### Moment Hélice ####
 
 Equation du moment créé par le la force de chacune des hélices:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_helice.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_helice.PNG)
 
-==== Moment Poids ====
+#### Moment Poids ####
 
 Equation du moment créé par le poid de chaque moteur+hélice:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_poids.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_poids.PNG)
 
 Donc le moment des deux poids s’annule. De la même façon, le moment des barres est nul ainsi que le moment créé par le bloc central.
 
 
-=== Conclusion ===
+### Conclusion ###
 
 En conclusion l'accélération angulaire peut s'exprimer de la façon suivante:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_pfd_conclusion.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_pfd_conclusion.PNG)
 
-== Modélisation Yaw ==
+## Modélisation Yaw ##
 De la même façon que pour le roll ou le pitch, on souhaite déduire l'acellération angulaire
 en fonction de la force des hélices.
 
 Schéma:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_yaw_schema.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_yaw_schema.PNG)
 
-=== Calcul des moments d'inertie ===
+### Calcul des moments d'inertie ###
 Le calcul des moments d'inertie est strictement le même que pour roll/pitch.
 
 En conclusion le moment d'inertie global est :
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_moment_inertie_global.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_moment_inertie_global.PNG)
 
-=== Calcul du moment central ===
+### Calcul du moment central ###
 Le poids n'entre pas en compte. Il ne reste plus que les moments créés par les accélérations des hélices.
 
 Le moment central est égal à :
-http://kkdrone.googlecode.com/svn/wiki/img/regul_yaw_moment.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_yaw_moment.PNG)
 
-=== Conclusion ===
+### Conclusion ###
 
 En conclusion l'accélération angulaire peut s'exprimer de la façon suivante:
 
-http://kkdrone.googlecode.com/svn/wiki/img/regul_yaw_conclusion.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/regul_yaw_conclusion.PNG)
 
-== Modélisation Gaz ==
+## Modélisation Gaz ##
 
-= Type de régulation =
+* Type de régulation *

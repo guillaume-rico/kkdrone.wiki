@@ -1,9 +1,9 @@
 #summary The building of an hexacopter for kkdrone
 
-= Sum up =
-<wiki:toc max_depth="3" />
 
-= Introduction =
+
+
+# Introduction #
 
 The aim of this page is to present my version of an hexaCopter. The first question is why an hexa ... ? the multiple answers are :
 - different than a quad
@@ -22,25 +22,25 @@ Remenber : All things you buy in a
 
 For helping the size of the drone, I use a very good web calculator : [http://www.ecalc.ch/xcoptercalc.htm?ecalc&lang=fr http://www.ecalc.ch/calcinclude/logo/p_ecalclogo.gif]
 
-There's also a helpful site for all their motor's tests : [http://www.bungymania.com/bmdb.php http://www.bungymania.com/imageshome/iconeshome/bungylogo.png]
+There's also a helpful site for all their motor's tests : [http://www.bungymania.com/bmdb.php http://www.bungymania.com/imageshome/iconeshome/bungylogo.PNG)]
 
-= Parts =
+# Parts #
 
 In this section, I present the whole hardware material for my Hexacopter
 
-== Frame ==
+## Frame ##
 The frame I use is the turnugy talon v1.0 proposed by hobbyking
 
 [http://www.hobbyking.com/hobbyking/store/__23790__Turnigy_Talon_Hexcopter_V1_0_Carbon_Fiber_Frame_625mm.html http://www.hobbyking.com/hobbyking/store/catalog/23790-3.jpg]
 
 The built of this frame isn't very difficult, but you must have the right tools ( I bougth a little tool set in a french hardware store : casto. [http://www.castorama.fr/store/Pochette-32-tournevis-de-precision-MAC-ALLISTER-prod8550006.html?navAction=push&navCount=3 http://www.castorama.fr/images/products/h/h_592399.jpg] )
 
-== Motors ==
+## Motors ##
 
 I choose those ones :
 [http://www.hobbyking.com/hobbyking/store/__35759__NTM_Prop_Drive_Series_35_30_1100kv_380w_DE_Warehouse_.html http://www.hobbyking.com/hobbyking/store/catalog/NTM3530-1100-thumb%281%29.jpg], I recommand you to buy the Accessory Pack http://www.hobbyking.com/hobbyking/store/catalog/acc-pack.jpg
 
-== ESCs ( Speed controllers ) ==
+## ESCs ( Speed controllers ) ##
 
 As the motor curves indicate a max of 42 A ( with 4S lipo, only 36 A with 3S ), I choose an ESC with a security margin :
 [http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=12191 http://www.hobbyking.com/hobbyking/store/catalog/TST-BEC45A-Thumb%281%29.jpg]
@@ -49,7 +49,7 @@ Here you can also buy the programming card : http://www.hobbyking.com/hobbyking/
 
 remenber : I need an ESC for each motor
 
-== Propellers ==
+## Propellers ##
 
 I choose 10*4.7 propellers :
 [http://www.hobbyking.com/hobbyking/store/__20864__1047SF_Combo_1047SF_R1047SF_3_Standard_3_Counter_Rotating_Per_Bag_.html http://www.hobbyking.com/hobbyking/store/catalog/074000007_t.jpg]
@@ -69,7 +69,7 @@ An other solution is to find a reseller near you, in grenoble city there's flash
 
 And blue, red, yellow, orange or green it's funny ( and the same price )
 
-== Flight controller ==
+## Flight controller ##
 
 There is a lot of kind of kk flight controller ( HK, KK, blueboard, blackboard, flycam ... )
 
@@ -82,44 +82,44 @@ And to program this card : you need an USBasp
 [http://www.hobbyking.com/hobbyking/store/__21321__USBasp_AVR_Programming_Device_for_ATMEL_proccessors.html http://www.hobbyking.com/hobbyking/store/catalog/21321%281%29-thumb.jpg] 
 
 
-== Batteries ==
+## Batteries ##
 
 There are multiple possibilities for the choice of the battery(ies) : 1 big battery or 2.
 
 
 
 
-=== Battery charger ===
+### Battery charger ###
 For battery charging, you need a battery charger. As I bought 4 batteries, I choose a battery which could recharge 4 batteries at a time of different kinds. [http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=15986 http://www.hobbyking.com/hobbyking/store/catalog/HK4B6-Thumb.jpg] and it's power supply [http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=13765 http://www.hobbyking.com/hobbyking/store/catalog/TGY20PRO_t.jpg]
  
-== Cable/power distro/connectors ==
+## Cable/power distro/connectors ##
 In this section 
 
 
-== R/C system ==
+## R/C system ##
 As I want 
 
 http://www.hobbyking.com/hobbyking/store/catalog/Mready-01_t.jpg
 
 
-= Software =
+# Software #
 
-== Environnement ==
-=== Host ===
+## Environnement ##
+### Host ###
 I work on ubuntu 64b distro 
 
-=== IDE ===
+### IDE ###
 Eclipse is my IDE, with the appropriate plugins (cdt, svn ... )
 
-=== Cross Compiler ===
+### Cross Compiler ###
 The cross-compiler is avr-gcc 4.7
 
-=== flash tool ===
+### flash tool ###
 for downloading, I use the kkmulticopterflashtool 0.72 with a 64 bits avrdude version
 
-== On board software ==
+## On board software ##
 For sure kkdrone lastest version
 
-= Building the Hexa =
+# Building the Hexa #
 
-= tests before fly =
+# tests before fly #

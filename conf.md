@@ -1,9 +1,9 @@
 #summary configuration
 
-= Sommaire =
-<wiki:toc max_depth="2" />
 
-= Introduction =
+
+
+# Introduction #
 
 Le drone est enfin monté, le code chargé. On peut commencer la configuration.
 ATTENTION:il est clairement préférable d'effectuer les étapes suivantes sans les helices 
@@ -12,14 +12,14 @@ ATTENTION:il est clairement préférable d'effectuer les étapes suivantes sans 
  * Inversion Accelerometre
  * Reglage PID
 
-= Sens de rotation des moteurs =
+# Sens de rotation des moteurs #
 Les moteurs doivent tourner dans le sens décrit ci-dessous:
 
-http://kkdrone.googlecode.com/svn/wiki/img/motor_rotation.PNG
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/motor_rotation.PNG)
 
 Si le moteur ne tourne pas dans le bon sens, inverser deux des trois fils qui l'alimentent.
 
-= Réglage des potentiomètres =
+# Réglage des potentiomètres #
 Le réglage des potentiomètres permet de définir les coefficients de régulation pour le vol.
 
 Nous vous conseillons les coefficients suivants:
@@ -27,7 +27,7 @@ Nous vous conseillons les coefficients suivants:
 
 En sachant que le 0 % est a fond en tournant le potentiomètre dans le sens anti-horaire.
 
-= Min Max Moteur =
+# Min Max Moteur #
  # Mettre le potentiomètre "Yaw" à 0 (a fond sens anti-horraire)
  # Mettre le stick des gaz dans la position la plus haute (A fond)
  # Allumer la télécommande
@@ -41,9 +41,9 @@ En sachant que le 0 % est a fond en tournant le potentiomètre dans le sens anti
  # Débrancher la batterie du quadcoptere.
  # Remettre le gain du Yaw
 
-= Inversion Gyroscope =
+# Inversion Gyroscope #
 
-http://kkdrone.googlecode.com/svn/wiki/img/axe.png
+![Materiel](https://raw.githubusercontent.com/wiki/guillaume-rico/kkdrone/img/axe.PNG)
 
 Il est souvent indispensable après une nouvelle installation de devoir inverser la réponse d'un des trois accéléromètre.
 

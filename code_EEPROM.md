@@ -1,15 +1,15 @@
 #summary Code EEPROM
 
-= Sommaire =
-<wiki:toc max_depth="3" />
 
-= Introduction =
+
+
+# Introduction #
 
 Cette page présente les différentes fonctions présente dans les fichiers du dossier EEPROM.
 
 L'EEPROM est une mémoire présente dans le microcontrolleur. Cette mémoire conserve les informations même lorsque le microntrolleur est éteint. On enregistre la configuration à l'intérieur.
 
-= Set_EEPROM_Default_Config =
+# Set_EEPROM_Default_Config #
 
 {{{
 /*
@@ -18,18 +18,18 @@ L'EEPROM est une mémoire présente dans le microcontrolleur. Cette mémoire con
  */
 void Set_EEPROM_Default_Config(void)
 {
-	Config.RollGyroDirection     = GYRO_REVERSED;
-	Config.PitchGyroDirection    = GYRO_NORMAL;
-	Config.YawGyroDirection      = GYRO_NORMAL;
+	Config.RollGyroDirection     # GYRO_REVERSED;
+	Config.PitchGyroDirection    # GYRO_NORMAL;
+	Config.YawGyroDirection      # GYRO_NORMAL;
 
-	Config.RxChannel1ZeroOffset  = 1520;
-	Config.RxChannel2ZeroOffset  = 1520;
-	Config.RxChannel3ZeroOffset  = 1120;
-	Config.RxChannel4ZeroOffset  = 1520;
+	Config.RxChannel1ZeroOffset  # 1520;
+	Config.RxChannel2ZeroOffset  # 1520;
+	Config.RxChannel3ZeroOffset  # 1120;
+	Config.RxChannel4ZeroOffset  # 1520;
 }
 }}}
 
-= Save_Config_to_EEPROM =
+# Save_Config_to_EEPROM #
 {{{
 /*
  * \fn void Save_Config_to_EEPROM(void)
@@ -44,7 +44,7 @@ void Save_Config_to_EEPROM(void)
 }
 }}}
 
-= Initial_EEPROM_Config_Load =
+# Initial_EEPROM_Config_Load #
 {{{
 /*
  * \fn void Initial_EEPROM_Config_Load(void)
@@ -55,7 +55,7 @@ void Initial_EEPROM_Config_Load(void)
 	// load up last settings from EEPROM
 	if(eeprom_read_byte((uint8_t*) EEPROM_DATA_START_POS )!=0x47)
 	{
-		Config.setup = 0x47;
+		Config.setup # 0x47;
 		Set_EEPROM_Default_Config();
 		// write to eeProm
 		Save_Config_to_EEPROM();
@@ -66,7 +66,7 @@ void Initial_EEPROM_Config_Load(void)
 }
 }}}
 
-= eeprom_write_block_changes =
+# eeprom_write_block_changes #
 {{{
 /*
  * \fn void eeprom_write_block_changes( const uint8_t * src, void * dest, size_t size )
@@ -89,7 +89,7 @@ void eeprom_write_block_changes( const uint8_t * src, void * dest, size_t size )
 }
 }}}
 
-= eeprom_write_byte_changed =
+# eeprom_write_byte_changed #
 {{{
 /*
  * \fn void eeprom_write_byte_changed( uint8_t * addr, uint8_t value )
@@ -99,7 +99,7 @@ void eeprom_write_block_changes( const uint8_t * src, void * dest, size_t size )
  */
 void eeprom_write_byte_changed( uint8_t * addr, uint8_t value )
 {
-	if(eeprom_read_byte(addr) != value)
+	if(eeprom_read_byte(addr) !# value)
 	{
 		eeprom_write_byte( addr, value );
 	}

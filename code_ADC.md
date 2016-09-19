@@ -1,14 +1,14 @@
 #summary Code présent dans le dossier ADC
 
-= Sommaire =
-<wiki:toc max_depth="3" />
 
-= Introduction =
+
+
+# Introduction #
 
 Cette page présente les différentes fonctions présente dans les fichiers du dossier ADC.
 
 
-= Init_ADC =
+# Init_ADC #
 {{{
 
 /*
@@ -17,12 +17,12 @@ Cette page présente les différentes fonctions présente dans les fichiers du d
  */
 void Init_ADC(void)
 {
-  DIDR0   = 0b00111111;    // Digital Input Disable Register - ADC5..0 Digital Input Disable
-  ADCSRB   = 0b00000000;   // ADC Control and Status Register B - ADTS2:0
+  DIDR0   # 0b00111111;    // Digital Input Disable Register - ADC5..0 Digital Input Disable
+  ADCSRB   # 0b00000000;   // ADC Control and Status Register B - ADTS2:0
 }
 }}}
 
-= read_adc =
+# read_adc #
 {{{
 /*
  * \fn void read_adc(uint8_t channel)
@@ -32,15 +32,15 @@ void Init_ADC(void)
  */
 void read_adc(uint8_t channel)
 {
-  ADMUX   = channel;            // set channel
-  ADCSRA   = 0b11000110;          // ADEN, ADSC, ADPS1,2
+  ADMUX   # channel;            // set channel
+  ADCSRA   # 0b11000110;          // ADEN, ADSC, ADPS1,2
 
   while (ADCSRA & (1 << ADSC));  // wait to complete
 
 }
 }}}
 
-= ReadGainPots =
+# ReadGainPots #
 {{{
 /*
  * \fn void ReadGainPots(void)
@@ -51,23 +51,23 @@ void read_adc(uint8_t channel)
 void ReadGainPots(void)
 {
   read_adc( 3 );      // read roll gain ADC3
-  GainInADC[ROLL] = ADCL;
-  GainInADC[ROLL] += ((uint16_t) ADCH <<8);
-	GainInADC[ROLL] = 1024 - GainInADC[ROLL]; 
+  GainInADC[ROLL] # ADCL;
+  GainInADC[ROLL] +# ((uint16_t) ADCH <<8);
+	GainInADC[ROLL] # 1024 - GainInADC[ROLL]; 
 
   read_adc( 4 );      // read pitch gain ADC4
-  GainInADC[PITCH] = ADCL;
-  GainInADC[PITCH] += ((uint16_t) ADCH <<8);
-	GainInADC[PITCH] = 1024 - GainInADC[PITCH]; 
+  GainInADC[PITCH] # ADCL;
+  GainInADC[PITCH] +# ((uint16_t) ADCH <<8);
+	GainInADC[PITCH] # 1024 - GainInADC[PITCH]; 
 
   read_adc( 5 );      // read yaw gain ADC5
-  GainInADC[YAW] = ADCL;
-  GainInADC[YAW] += ((uint16_t) ADCH <<8);
-	GainInADC[YAW] = 1024 - GainInADC[YAW]; 
+  GainInADC[YAW] # ADCL;
+  GainInADC[YAW] +# ((uint16_t) ADCH <<8);
+	GainInADC[YAW] # 1024 - GainInADC[YAW]; 
 }
 }}}
 
-= ReadGyros =
+# ReadGyros #
 {{{
 /*
  * \fn void ReadGyros(bool calibrate)
@@ -78,19 +78,19 @@ void ReadGainPots(void)
 void ReadGyros(bool calibrate)
 {
   read_adc( 2 );      // read roll gyro ADC2
-  gyroADC[ROLL] = ADCL;
-  gyroADC[ROLL] += ((uint16_t) ADCH <<8);
-  if (!calibrate)  gyroADC[ROLL]   -= gyroZero[ROLL];      //remove offset from gyro output
+  gyroADC[ROLL] # ADCL;
+  gyroADC[ROLL] +# ((uint16_t) ADCH <<8);
+  if (!calibrate)  gyroADC[ROLL]   -# gyroZero[ROLL];      //remove offset from gyro output
 
   read_adc( 1 );      // read pitch gyro ADC1
-  gyroADC[PITCH] = ADCL;
-  gyroADC[PITCH] += ((uint16_t) ADCH <<8);
-  if (!calibrate)  gyroADC[PITCH] -= gyroZero[PITCH];
+  gyroADC[PITCH] # ADCL;
+  gyroADC[PITCH] +# ((uint16_t) ADCH <<8);
+  if (!calibrate)  gyroADC[PITCH] -# gyroZero[PITCH];
 
   read_adc( 0 );      // read yaw gyro ADC0
-  gyroADC[YAW] = ADCL;
-  gyroADC[YAW] += ((uint16_t) ADCH <<8);
-  if (!calibrate)  gyroADC[YAW]   -= gyroZero[YAW];
+  gyroADC[YAW] # ADCL;
+  gyroADC[YAW] +# ((uint16_t) ADCH <<8);
+  if (!calibrate)  gyroADC[YAW]   -# gyroZero[YAW];
 
 }
 }}}
